@@ -1,4 +1,5 @@
 // @ts-check
+/* eslint-disable @typescript-eslint/no-require-imports */
 const { fontFamily } = require('tailwindcss/defaultTheme')
 const colors = require('tailwindcss/colors')
 
@@ -17,12 +18,12 @@ module.exports = {
     extend: {
       keyframes: {
         shaking: {
-          '0%': {marginLeft: '1px'},
-          '10%': {marginRight: '1px'},
-        }
+          '0%': { marginLeft: '1px' },
+          '10%': { marginRight: '1px' },
+        },
       },
       animation: {
-        shaking: 'shaking 0.1s ease-in-out'
+        shaking: 'shaking 0.1s ease-in-out',
       },
       lineHeight: {
         11: '2.75rem',
@@ -34,7 +35,7 @@ module.exports = {
         sans: ['var(--font-space-grotesk)', ...fontFamily.sans],
       },
       colors: {
-        primary: colors.lime,
+        primary: colors.cyan,
         gray: colors.neutral,
       },
       zIndex: {
