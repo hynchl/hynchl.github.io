@@ -16,6 +16,14 @@ export default function News() {
   return (
     <>
       <ul className="pb-2">
+        • Attended ISMAR 2026 (October 5–9, 2026) in Bari, Italy, where our paper{' '}
+        <i>
+          Are You Empathizing with Me? Exploring External Expressions of Empathy in Interpersonal VR
+          Communication
+        </i>
+        , led by Bowon Kim, was presented.
+      </ul>
+      <ul className="pb-2">
         • Participated in <i>Lemon</i>, a new work by Kim Heecheon, for his solo exhibition{' '}
         <NewsLink href="https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1565012&acadmyEeNo=0&evtNo=0&glolangType=KOR">
           <i>Moles</i>
