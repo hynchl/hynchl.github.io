@@ -18,8 +18,8 @@ export default function News() {
       <ul className="pb-2">
         • Attended ISMAR 2026 (October 5–9, 2026) in Bari, Italy, where our paper{' '}
         <i>
-          Are You Empathizing with Me? Exploring External Expressions of Empathy in Interpersonal VR
-          Communication
+          Beyond Single-Perspective Ground Truth: Systematic Biases and Inter-Perspective
+          Misalignment in Avatar-Mediated Emotion Perception
         </i>
         , led by Bowon Kim, was presented.
       </ul>
