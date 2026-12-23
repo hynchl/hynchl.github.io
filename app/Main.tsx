@@ -7,6 +7,9 @@ import News from './News'
 
 const MAX_DISPLAY = 10000
 
+// Same hover highlight as the [link] buttons in the lists; used for [CV] and contact links
+const CONTACT_LINK = 'rounded-sm hover:animate-shaking-loop hover:bg-green-600 hover:text-black'
+
 function formatNames(names) {
   if (names.length === 0) return ''
   if (names.length === 1) return names[0]
@@ -520,7 +523,10 @@ export default function Home({
         <h1 className="sticky top-0 w-14 pt-2 font-black xl:w-28">{siteMetadata.title} </h1>
         <p>{siteMetadata.description}</p>
         <p>
-          <Link href="https://docs.google.com/document/d/1WFXyfm1MaXvMnvt22WxjTEFSI5Q9_H6R_vDjJCU6Yyw/edit?usp=sharing">
+          <Link
+            className={CONTACT_LINK}
+            href="https://docs.google.com/document/d/1WFXyfm1MaXvMnvt22WxjTEFSI5Q9_H6R_vDjJCU6Yyw/edit?usp=sharing"
+          >
             [CV]
           </Link>
         </p>
@@ -601,23 +607,34 @@ export default function Home({
             <h1 className="w-14 pt-2 font-black xl:w-28">contact </h1>
             <ul className="">
               <li>
-                {' '}
-                mail: <a href="mailto:hyunchul.kim@kaist.ac.kr">hyunchul.kim@kaist.ac.kr</a> or{' '}
-                <a href="mailto:mail@hyunchul.kim">mail@hyunchul.kim </a>
-              </li>
-              <li>
-                {' '}
-                <a href="https://www.linkedin.com/in/hynchl">
-                  linkedin: www.linkedin.com/in/hynchl{' '}
+                mail:{' '}
+                <a className={CONTACT_LINK} href="mailto:hyunchul.kim@kaist.ac.kr">
+                  hyunchul.kim@kaist.ac.kr
                 </a>{' '}
+                or{' '}
+                <a className={CONTACT_LINK} href="mailto:mail@hyunchul.kim">
+                  mail@hyunchul.kim
+                </a>
               </li>
               <li>
-                {' '}
-                <a href="https://instagram.com/hynchl"> instagram: hynchl </a>{' '}
+                <a className={CONTACT_LINK} href="https://www.linkedin.com/in/hynchl">
+                  linkedin: www.linkedin.com/in/hynchl
+                </a>
               </li>
               <li>
-                {' '}
-                <a href="https://x.com/kimhynchl"> twitter: kimhynchl </a>{' '}
+                <a className={CONTACT_LINK} href="https://instagram.com/hynchl">
+                  instagram: hynchl
+                </a>
+              </li>
+              <li>
+                <a className={CONTACT_LINK} href="https://www.are.na/hyunchul-kim-xt-iqwje-ow">
+                  are.na: Hyunchul Kim
+                </a>
+              </li>
+              <li>
+                <a className={CONTACT_LINK} href="https://x.com/kimhynchl">
+                  twitter: kimhynchl
+                </a>
               </li>
             </ul>
           </div>

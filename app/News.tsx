@@ -16,6 +16,15 @@ export default function News() {
   return (
     <>
       <ul className="pb-2">
+        • Our paper{' '}
+        <i>
+          Turn-Taking Correlates of Perceived Social Connection in Virtual Reality Group
+          Conversations
+        </i>
+        , a collaboration with Sihyun Jeong, Chloe Noh, and Prof. Jeongmi Lee, was accepted to CHI
+        2027.
+      </ul>
+      <ul className="pb-2">
         • Attended ISMAR 2026 (October 5–9, 2026) in Bari, Italy, where our paper{' '}
         <i>
           Beyond Single-Perspective Ground Truth: Systematic Biases and Inter-Perspective
@@ -64,7 +73,7 @@ export default function News() {
       </ul>
       <ul className="pb-2">
         • <i>WriteHere</i>, led by Jaeryung Chung, a project I contributed to as an Apple Vision Pro
-        application developer, won the iF Design Award 2026! <br />
+        application developer, won the iF Design Award 2026. <br />
         <span className="ml-4">
           <NewsLink href="https://creativitysupport.github.io/">[project page]</NewsLink>
         </span>
@@ -92,7 +101,7 @@ export default function News() {
             <NewsLink href="https://cixschool2025.isir.upmc.fr/">
               Computational interaction summer school
             </NewsLink>{' '}
-            in Paris, France!
+            in Paris, France.
           </ul>
           <ul className="pb-2">
             • Presented a full paper at CHI 2025 (April 28 – May 1, 2025) in Yokohama, Japan.

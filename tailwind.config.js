@@ -21,9 +21,15 @@ module.exports = {
           '0%': { marginLeft: '1px' },
           '10%': { marginRight: '1px' },
         },
+        // Two fixed positions; with steps(1) it jumps between them instead of easing
+        'shaking-step': {
+          '0%': { marginLeft: '1px', marginRight: '0' },
+          '50%': { marginLeft: '0', marginRight: '1px' },
+        },
       },
       animation: {
         shaking: 'shaking 0.1s ease-in-out',
+        'shaking-loop': 'shaking-step 0.5s steps(1, end) infinite',
       },
       lineHeight: {
         11: '2.75rem',
