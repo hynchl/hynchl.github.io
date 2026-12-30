@@ -16,6 +16,10 @@ export default function News() {
   return (
     <>
       <ul className="pb-2">
+        • Will present my research at HCI Korea 2027 (January 27–29, 2027) as a selected speaker in
+        the Outstanding Early-Career Researchers Session.
+      </ul>
+      <ul className="pb-2">
         • Our paper{' '}
         <i>
           Turn-Taking Correlates of Perceived Social Connection in Virtual Reality Group
